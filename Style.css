@@ -1,0 +1,61 @@
+.top-container {
+    position: relative;
+    text-align: center;
+}
+
+.title-text {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-family: "Dancing Script", cursive;
+      font-optical-sizing: auto;
+      font-weight: bold;
+      font-style: normal;
+      color: #407398; 
+}
+
+.d-block {
+    border-radius: 50%;
+}
+
+h2 {
+    color: #407398; 
+    text-align: center;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 3fr 3fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 30px;
+}
+
+.skills {
+    margin-top: 100px;
+    margin-bottom: 120px;
+}
+
+.container {
+    margin-bottom: 100px;
+}
+
+h3 {
+    color: #aed1e4;
+}
+
+.contact {
+    text-align: center;
+    margin-top: 100px;
+}
+
+ hr {
+    width: 40%;
+    margin-left: 30%;
+    margin-right: 30%;
+    border: solid #dbdfe2;
+ }
+
+ .footer {
+    background-color: #aed1e4;
+  }
